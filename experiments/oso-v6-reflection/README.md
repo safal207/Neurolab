@@ -1,4 +1,17 @@
-# Osozn3 v6: feedback pilot and next hypothesis
+# Neurolab — evidence, uncertainty, and context reduction
+
+**Lead result: trim context only while the whole proof survives.** A shorter packet is not successful if it preserves the answer but removes the source needed to establish it.
+
+| Experiment | Measured result | What it does not establish |
+|---|---|---|
+| [DIOGENES-CUP-001 — preserve the proof](diogenes-cup-001/README.md) | Typed filtering and exact deduplication reduced whitespace-delimited words by **91.25%** in intentionally noisy packets; correct status and exact citation IDs stayed at **600/600**. Blind two-record truncation fell to **178/600**. | Not a measurement of billed tokens, cost, or LLM quality; evidence types were given as structured metadata. |
+| [DIOGENES-001 — prestige vs. provenance](diogenes-001/README.md) | In 5,000 synthetic pairs, title/tone-only decision flips fell **43.2% → 0%** after paired training. Meaningful provenance upgrades still affected acceptance; error at matched 80% coverage fell **15.56% → 12.43%**. | The shortcut was planted, and the nuisance fields were explicitly separated. No evidence yet on natural text or real LLMs. |
+| [SOCRATES-001 — can the evidence settle the answer?](socrates-001/README.md) | At matched 80% coverage, error was **5.12%** for calibrated confidence and **5.16%** for the separate answerability scorer. The interval included zero; the predeclared criterion was not met. | Does not rule out value when evidence structure matters and the calibrated control leaves meaningful headroom. |
+| [Osozn3 v6 feedback pilot](#what-we-measured) | At 40% masking and 80% coverage, error was **24.33%** with feedback off and **24.28%** with it on; the interval included zero. | Not a full PyTorch rerun or end-to-end retraining; no reliable gain established. |
+
+**Next gate:** use controlled pairs written as natural text, freeze one model version and its settings, and run full, reduced, and proof-deleted inputs in fresh contexts. Compare exact answer plus supporting citations, appropriate abstention, and billed input tokens. Target: at least 30% fewer input tokens and no more than a one-percentage-point loss in joint answer-and-citation accuracy, with paired uncertainty reported. This run has not been performed.
+
+## Osozn3 v6 pilot and SOCRATES-001 protocol
 
 ## What we measured
 
