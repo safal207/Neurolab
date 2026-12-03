@@ -32,4 +32,4 @@ The philosophers are design prompts, not claims about their technical views:
 3. Primary endpoint: paired change in answered-case error at 80% coverage on the untouched test set. Fix coverage by rank for the offline comparison; separately report error and attained coverage using validation-fixed thresholds. Also report full risk–coverage curves and rejection rate on answerable cases. Compute paired intervals by resampling underlying cases, not masks.
 4. Proceed only if the reduction is at least 2 points versus calibrated confidence, the paired 95% interval excludes zero, and correct answers on genuinely answerable cases do not fall by more than 1 point. Otherwise treat the hypothesis as unsupported in this setup. Do not tune on test results.
 
-Not yet run. This branch records results and a test plan; it does not change model behavior.
+Executed: see the [SOCRATES-001 report](socrates-001/README.md). The predeclared criterion was not met. The branch does not change model behavior.
