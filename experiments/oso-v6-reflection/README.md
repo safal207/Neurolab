@@ -1,0 +1,35 @@
+# Osozn3 v6: feedback pilot and next hypothesis
+
+## What we measured
+
+The pilot mirrors the state update in [Osozn3 v6](../../Osozn3.ipynb) in NumPy. Paired variants share generated data, initialization, and the same ridge-classifier training procedure; each classifier is fitted separately. The recurrent backbone is frozen. Memory is independent for each example and persists only across that example's inner cycles. This is not a full PyTorch notebook rerun or end-to-end retraining.
+
+Eight seeds, each with 1,500 training cases and 1,000 held-out cases at each masking rate (0%, 40%, 70%; 24,000 held-out cases across conditions, shared by both variants). At a given coverage, each variant answers the examples it ranks as most certain by absolute classifier score. Percentages below measure error among answered cases.
+
+| Masking rate | Coverage | Feedback off | Feedback on |
+|---|---:|---:|---:|
+| 0% | 80% | 9.80% | 9.83% |
+| 40% | 80% | 24.33% | 24.28% |
+| 70% | 80% | 35.44% | 35.44% |
+
+At 40% masking and 80% coverage, the paired difference was −0.047 percentage points (on minus off; approximate seed-bootstrap 95% interval: −0.141 to +0.047). The feedback changed the representation, but the pilot did not establish a meaningful reduction in errors. This result is not proof that feedback cannot help in a trained model.
+
+Run with Python and NumPy: `python oso-v6-pilot.py`. The script saves `oso-v6-results.json` in the current directory. In that JSON, the model order is off, on; the interval order is lower, upper.
+
+## Next hypothesis: SOCRATES-001
+
+**Hypothesis.** An explicit estimate of whether the available evidence is sufficient can choose better cases to answer than confidence calibration alone. At equal 80% answer coverage, it should reduce error among answered cases by at least 2 absolute percentage points on a held-out distribution of missing evidence.
+
+The philosophers are design prompts, not claims about their technical views:
+- **Socrates:** ask what supports the answer. Train a separate answerability head, not another name for classifier confidence.
+- **Pyrrho:** withhold judgment when the observed facts permit opposite conclusions. Create cases with identical visible evidence but two valid completions yielding opposite labels.
+- **Aristotle:** test the distinction against counterexamples. Pair insufficient cases with cases missing just as much information, but where the hidden facts cannot change the conclusion. This checks that the head learns sufficiency, not just missingness.
+
+### Experimental design
+
+1. Use a finite synthetic rule so answerability can be computed exactly by enumerating valid hidden completions. Split by underlying case before generating masks. Hold out rule families or mask patterns to test transfer.
+2. Keep the backbone and answer classifier frozen and identical. Compare calibrated answer confidence alone, a missingness-only control, and calibrated confidence plus a trained answerability head. Give the primary confidence baseline and answerability head access to the same observed evidence; do not expose hidden completions at inference. Fit all calibration and routing parameters on validation only.
+3. Primary endpoint: paired change in answered-case error at 80% coverage on the untouched test set. Fix coverage by rank for the offline comparison; separately report error and attained coverage using validation-fixed thresholds. Also report full risk–coverage curves and rejection rate on answerable cases. Compute paired intervals by resampling underlying cases, not masks.
+4. Proceed only if the reduction is at least 2 points versus calibrated confidence, the paired 95% interval excludes zero, and correct answers on genuinely answerable cases do not fall by more than 1 point. Otherwise treat the hypothesis as unsupported in this setup. Do not tune on test results.
+
+Not yet run. This branch records results and a test plan; it does not change model behavior.
