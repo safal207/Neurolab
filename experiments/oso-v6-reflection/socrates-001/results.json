@@ -1,0 +1,220 @@
+{
+  "targetCoverage": 0.8,
+  "coverageGrid": [
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    1
+  ],
+  "seeds": {
+    "train": 2026120301,
+    "val": 2026120302,
+    "test": 2026120303,
+    "boot": 361103
+  },
+  "counts": {
+    "train": 4958,
+    "val": 1783,
+    "test": 3588
+  },
+  "testExamples": 7176,
+  "maskedFractionTest": 0.5,
+  "discardedPairs": {
+    "train": 42,
+    "val": 17,
+    "test": 1412
+  },
+  "disjointMaskPatternCounts": {
+    "train": 1393,
+    "val": 964,
+    "test": 923
+  },
+  "validatedOppositeCompletionCount": 3588,
+  "metrics": {
+    "standard": {
+      "curve": [
+        {
+          "coverage": 0.5,
+          "risk": 0.0002787068004459492,
+          "answerableCorrectAccepted": 0.995819397993311
+        },
+        {
+          "coverage": 0.6499442586399108,
+          "risk": 0.01758147512864494,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.7998885172798216,
+          "risk": 0.051742160278745675,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.8999442586399108,
+          "risk": 0.0840817590585321,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 1,
+          "risk": 0.11831103678929766,
+          "answerableCorrectAccepted": 1
+        }
+      ],
+      "validationFixedThreshold": {
+        "coverage": 0.7989130434782609,
+        "risk": 0.05145648002790859,
+        "answerableCorrectAccepted": 1
+      },
+      "cutoff": 0.7262863665258478
+    },
+    "strong": {
+      "curve": [
+        {
+          "coverage": 0.5,
+          "risk": 0.0002787068004459492,
+          "answerableCorrectAccepted": 0.9916387959866221
+        },
+        {
+          "coverage": 0.6499442586399108,
+          "risk": 0.01736706689536882,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.7998885172798216,
+          "risk": 0.051219512195122,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.8999442586399108,
+          "risk": 0.08392691235676675,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 1,
+          "risk": 0.11831103678929766,
+          "answerableCorrectAccepted": 1
+        }
+      ],
+      "validationFixedThreshold": {
+        "coverage": 0.8058807134894092,
+        "risk": 0.053605395123638266,
+        "answerableCorrectAccepted": 1
+      },
+      "cutoff": 0.7293522972407429
+    },
+    "missingness": {
+      "curve": [
+        {
+          "coverage": 0.5,
+          "risk": 0.11259754738015604,
+          "answerableCorrectAccepted": 0.5
+        },
+        {
+          "coverage": 0.6499442586399108,
+          "risk": 0.11599485420240141,
+          "answerableCorrectAccepted": 0.6499442586399108
+        },
+        {
+          "coverage": 0.7998885172798216,
+          "risk": 0.11550522648083628,
+          "answerableCorrectAccepted": 0.7998885172798216
+        },
+        {
+          "coverage": 0.8999442586399108,
+          "risk": 0.11613502632393935,
+          "answerableCorrectAccepted": 0.8999442586399108
+        },
+        {
+          "coverage": 1,
+          "risk": 0.11831103678929766,
+          "answerableCorrectAccepted": 1
+        }
+      ],
+      "validationFixedThreshold": {
+        "coverage": 1,
+        "risk": 0.11831103678929766,
+        "answerableCorrectAccepted": 1
+      },
+      "cutoff": 0.8628892350751017
+    },
+    "answerability": {
+      "curve": [
+        {
+          "coverage": 0.5,
+          "risk": 0.0002787068004459492,
+          "answerableCorrectAccepted": 0.9955406911928651
+        },
+        {
+          "coverage": 0.6499442586399108,
+          "risk": 0.01758147512864494,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.7998885172798216,
+          "risk": 0.05156794425087108,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.8999442586399108,
+          "risk": 0.08361721895323626,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 1,
+          "risk": 0.11831103678929766,
+          "answerableCorrectAccepted": 1
+        }
+      ],
+      "validationFixedThreshold": {
+        "coverage": 0.8114548494983278,
+        "risk": 0.054954490812296086,
+        "answerableCorrectAccepted": 1
+      },
+      "cutoff": 0.7193131645189941
+    },
+    "oracle": {
+      "curve": [
+        {
+          "coverage": 0.5,
+          "risk": 0,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.6499442586399108,
+          "risk": 0.01736706689536882,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.7998885172798216,
+          "risk": 0.050000000000000044,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 0.8999442586399108,
+          "risk": 0.08392691235676675,
+          "answerableCorrectAccepted": 1
+        },
+        {
+          "coverage": 1,
+          "risk": 0.11831103678929766,
+          "answerableCorrectAccepted": 1
+        }
+      ],
+      "validationFixedThreshold": {
+        "coverage": 0.8074136008918618,
+        "risk": 0.05229547808077317,
+        "answerableCorrectAccepted": 1
+      },
+      "cutoff": 0.71875
+    }
+  },
+  "primary": {
+    "deltaRiskPP": 0.034843205574908165,
+    "ci95PP": [
+      -0.08710801393728221,
+      0.06968641114982535
+    ],
+    "deltaAnswerableCorrectAcceptedPP": 0
+  },
+  "pass": false
+}
