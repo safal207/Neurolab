@@ -14,3 +14,5 @@ These are modern experimental analogies, not attributions of ML concepts to anci
 Start with the paired prestige swaps and a positive control for actual source quality. Use the same questions, evidence and underlying assessment across methods. Randomize surface labels and order; hold out templates and source types. Compare the same baseline as SOCRATES-001 with an evidence-aware scorer at matched 80% coverage; report the change in flip rate alongside answered-case error and positive-control update rate. Freeze thresholds on development data and resample whole cases for uncertainty, not individual paraphrases.
 
 Why start here: unlike simple missingness, persuasive presentation can change confidence even when the evidentiary basis is identical. This is a hypothesis, not a result. No benchmark or model behavior changes in this document.
+
+Pilot completed: [DIOGENES-001 results and limitations](diogenes-001/README.md).
