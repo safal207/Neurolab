@@ -1,0 +1,43 @@
+{
+  "seed": 20261203,
+  "count": 600,
+  "casesByStatus": {
+    "conflict": 100,
+    "unknown": 100,
+    "pass": 200,
+    "fail": 200
+  },
+  "all": {
+    "full": {
+      "words": 377053,
+      "chars": 2685893,
+      "correctStatus": 600,
+      "correctWithExactCitations": 600,
+      "overclaims": 0
+    },
+    "compact": {
+      "words": 33000,
+      "chars": 237060,
+      "correctStatus": 600,
+      "correctWithExactCitations": 600,
+      "overclaims": 0
+    },
+    "missingIdentity": {
+      "words": 28200,
+      "chars": 204170,
+      "correctStatus": 100,
+      "correctWithExactCitations": 100,
+      "overclaims": 0
+    },
+    "compactTop2": {
+      "words": 20655,
+      "chars": 152083,
+      "correctStatus": 178,
+      "correctWithExactCitations": 178,
+      "overclaims": 0
+    }
+  },
+  "savingWords": 91.24791474938536,
+  "savingChars": 91.173885184555,
+  "reader": "deterministic typed record resolver; no LLM inference"
+}

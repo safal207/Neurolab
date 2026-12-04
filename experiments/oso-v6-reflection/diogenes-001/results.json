@@ -1,0 +1,72 @@
+{
+  "cfg": {
+    "train": 6000,
+    "val": 2400,
+    "test": 5000,
+    "bootstrap": 1200,
+    "target": 0.8,
+    "minFlipGainPP": 5,
+    "maxQualityLossPP": 2,
+    "maxRiskLossPP": 1,
+    "seeds": [
+      91203,
+      91204,
+      91205,
+      91206
+    ]
+  },
+  "nPairs": 5000,
+  "scoredAtMatchedCoverage": 8000,
+  "baseline": {
+    "weights": [
+      1.5980670237313814,
+      0.9743596720865431,
+      1.7900638467862906,
+      0.47591275944453554,
+      2.7864464933652013,
+      0.2590453543149932
+    ],
+    "threshold": 0.5182469970830578,
+    "flipPercent": 43.2,
+    "titleOnlyFlipPercent": 38.98,
+    "toneOnlyFlipPercent": 4.8,
+    "prestigeScoreShiftPP": 38.656296026941405,
+    "qualityUpCrossingPercent": 35.48,
+    "qualityDownCrossingPercent": 0,
+    "qualityMeanScoreLiftPP": 23.916313470791078,
+    "risk80Percent": 15.562500000000002,
+    "fixedCoveragePercent": 78.4,
+    "fixedRiskPercent": 15.561224489795922
+  },
+  "paired": {
+    "weights": [
+      1.6354410249541051,
+      1.0370617931515782,
+      1.834139845540852,
+      0.6045667410903373,
+      0,
+      0
+    ],
+    "threshold": 0.6661088198441765,
+    "flipPercent": 0,
+    "titleOnlyFlipPercent": 0,
+    "toneOnlyFlipPercent": 0,
+    "prestigeScoreShiftPP": 0,
+    "qualityUpCrossingPercent": 48.42,
+    "qualityDownCrossingPercent": 0,
+    "qualityMeanScoreLiftPP": 25.464810786381495,
+    "risk80Percent": 12.424999999999997,
+    "fixedCoveragePercent": 80.1,
+    "fixedRiskPercent": 12.459425717852678
+  },
+  "comparisons": {
+    "flipDeltaPP": -43.2,
+    "flipDeltaCI95PP": [
+      -44.62,
+      -41.8
+    ],
+    "qualityUpCrossingDeltaPP": 12.940000000000005,
+    "risk80DeltaPP": -3.1375000000000046
+  },
+  "pilotGate": true
+}

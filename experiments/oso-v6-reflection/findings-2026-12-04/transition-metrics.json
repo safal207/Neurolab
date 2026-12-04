@@ -1,0 +1,26 @@
+{
+  "carry": {
+    "n": 216,
+    "correct": 96,
+    "premature": 104,
+    "delayed": 0,
+    "missed_conflict": 8,
+    "stale_on_first_new": 24
+  },
+  "scope-last": {
+    "n": 216,
+    "correct": 184,
+    "premature": 24,
+    "delayed": 0,
+    "missed_conflict": 8,
+    "stale_on_first_new": 0
+  },
+  "context+proof": {
+    "n": 216,
+    "correct": 216,
+    "premature": 0,
+    "delayed": 0,
+    "missed_conflict": 0,
+    "stale_on_first_new": 0
+  }
+}
