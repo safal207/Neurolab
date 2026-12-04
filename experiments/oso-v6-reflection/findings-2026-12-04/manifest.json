@@ -1,0 +1,26 @@
+{
+  "RAW-EVIDENCE-005": {
+    "label": "recorded synthetic benchmark",
+    "archive": "Neurolab-RAW-EVIDENCE-005.zip",
+    "sha256": "566f6a315b3c44aaeb9047977cfa31339bfc2570987c0b6589de23e698dddd09",
+    "bytes": 17763
+  },
+  "RAW-SCOPE-006": {
+    "label": "recorded synthetic benchmark",
+    "archive": "Neurolab-RAW-SCOPE-006.zip",
+    "sha256": "05221ea1bed99a21dcf48e39f734420ea4c925bb9c30ba61c451e0f814d51fc2",
+    "bytes": 19108
+  },
+  "RAW-EXECUTION-007": {
+    "label": "recorded synthetic benchmark",
+    "archive": "Neurolab-RAW-EXECUTION-007.zip",
+    "sha256": "927af302fe2b5cc83c9290bfa347210cdd8c36754371e284104197046a870f0b",
+    "bytes": 15558
+  },
+  "TRANSITION-008": {
+    "label": "recorded synthetic benchmark",
+    "archive": "Neurolab-TRANSITION-008.zip",
+    "sha256": "b6397e892594ed5285a0e07195c73545bcb8ab63829a4116c96bc1423da7b001",
+    "bytes": 7388
+  }
+}
